@@ -7,7 +7,7 @@ h2. Version 1.0
 # Basic Bar Chart Support (Done)
 # Basic Line Chart Support (Done)
 # Basic Pie Chart Support
-# Gruff style themes / colour support ( Partially Implemented)
+# Gruff style themes / colour support (Done)
 # Include images if you really _really_ want to.
 # Better Dynamic Sizing
 
