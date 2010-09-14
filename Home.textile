@@ -1,10 +1,21 @@
 h1. Roadmap
 
+The planed direction for Prawn::Graph is as follows:
+
+h2. Version 1.0
+
 # Basic Bar Chart Support (Done)
 # Basic Line Chart Support (Done)
 # Basic Pie Chart Support
-# More customisation options
-    *  Gruff style themes / colour support
-    *  Include images if you really _really_ want to.
+# Gruff style themes / colour support
+# Include images if you really _really_ want to.
+# Better Dynamic Sizing
+
+h2. Version 2.0
+
 # More graph types
-# Dynamic Sizing
+# Combination charts
+
+h1. Benefits to Prawn it's self
+
+Will extend prawn/graphics to make more of the wonderful drawing features of PDF available to users, such as gradient fills and colour tables. 
