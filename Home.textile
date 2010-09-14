@@ -1,1 +1,10 @@
-Welcome to the prawn-graph wiki!
+h1. Roadmap
+
+# Basic Bar Chart Support (Done)
+# Basic Line Chart Support (Done)
+# Basic Pie Chart Support
+# More customisation options
+    *  Gruff style themes / colour support
+    *  Include images if you really _really_ want to.
+# More graph types
+# Dynamic Sizing
