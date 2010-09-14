@@ -16,6 +16,6 @@ h2. Version 2.0
 # More graph types
 # Combination charts
 
-h1. Benefits to Prawn it's self
+h1. Benefits to Prawn itself
 
 Will extend prawn/graphics to make more of the wonderful drawing features of PDF available to users, such as gradient fills and colour tables. 
